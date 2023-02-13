@@ -4,4 +4,4 @@
 
 ## EC-Earth users
 
-- [[Known bugs]]
+- [[Known errors]]
