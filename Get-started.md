@@ -1,5 +1,6 @@
 ## Administration
 
+- Get [[workstation access]]
 
 ## Installation
 
