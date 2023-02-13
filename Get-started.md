@@ -3,9 +3,7 @@
 
 ## Installation
 
-- VScode
-- Python
-- Github
+- [[VScode]]
+- [[Python]]
+- [[Github]]
 
-
-## 
